@@ -11,7 +11,7 @@ const montserrat = Montserrat({
 });
 
 export const metadata: Metadata = {
-  title: "The Wolf Network",
+  title: "The Iceout",
   description: "Relief. Discretion. Precision.",
   icons: {
     icon: "/wolf.svg",
